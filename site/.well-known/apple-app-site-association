@@ -1,0 +1,10 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["REPLACE_WITH_APPLE_TEAM_ID.com.tutin.app"],
+        "components": [{ "/": "/join/*", "comment": "Batch invite links" }]
+      }
+    ]
+  }
+}

@@ -10,6 +10,18 @@
 
 ---
 
+## 🚀 What Vercel serves
+
+Vercel deploys the static site in **`site/`** (see `vercel.json`: no build step, `outputDirectory: site`).
+
+- `site/index.html` — landing page (two-phone hero, features, profile link, how it works, FAQ)
+- `site/join.html` — batch invite page for `/join/{CODE}` links and QR codes
+- `site/privacy.html`, `site/terms.html`, `site/delete-account.html` — legal pages (Play Store)
+- `/teacher/{id}` is proxied to Firebase Hosting (`tutin-836ca.web.app`), where a Cloud Function renders the teacher profile with WhatsApp link previews
+- `site/.well-known/assetlinks.json` — Android App Links (fill in the SHA-256 fingerprints)
+
+The older vanilla page (`index.html`, `styles.css`, `script.js`) and the React prototype (`src/`) are kept in the repo but no longer deployed. To roll back, delete `vercel.json`.
+
 ## 🌟 Overview
 
 This repository contains the complete, standalone landing page for **Tutin**, meticulously built to mirror the branding, design tokens, and educational workflows of the native Flutter mobile application.
